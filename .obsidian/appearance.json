@@ -1,0 +1,10 @@
+{
+  "enabledCssSnippets": [
+    "heading-colors",
+    "add-spacing+paragraphs",
+    "code-block-background",
+    "custom-links",
+    "folder-title-color",
+    "style-blockquoates"
+  ]
+}

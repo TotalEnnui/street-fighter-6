@@ -1,0 +1,5 @@
+/* Custom list bullets */
+.markdown-preview-view ul li::marker {
+  color: #4caf50; /* green bullets */
+  font-size: 1.2em;
+}
