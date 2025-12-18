@@ -20,11 +20,11 @@ tags:
 
 ## Classic Controls
 
-**Heavy Punch (HP) + Heavy Kick (HK)**
+**Heavy Punch (HP) + Heavy Kick (HK)**/ (R1+ R2)
 ### Alternative Method (Universal)
 
 Even while using Modern Controls, you can still use the "Classic" input if you prefer or if you have remapped your shoulder buttons:
 
 - **Input:** Press **Heavy Attack + Drive Parry** simultaneously.
 - **Circle + R1**
-- 
+
