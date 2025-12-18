@@ -4,36 +4,6 @@
     "type": "split",
     "children": [
       {
-        "id": "432267eeeaa52817",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "9db3092dd09fbce7",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "drive reversal.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "drive reversal"
-            }
-          }
-        ]
-      },
-      {
         "id": "25f60d2e0204ca25",
         "type": "tabs",
         "children": [
@@ -213,14 +183,14 @@
       "bases:Create new base": false
     }
   },
-  "active": "225925edda068fb8",
+  "active": "6d88fc7ed693926c",
   "lastOpenFiles": [
+    "drive reversal.md",
     "drive impact.md",
     "drive parry.md",
     "drive gauge.md",
     "burnout.md",
     "assist button.md",
-    "drive reversal.md",
     "drive system.md",
     "modern controls.md",
     "drive rush.md",
